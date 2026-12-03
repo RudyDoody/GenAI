@@ -27,7 +27,7 @@ WHY_PICK = [
     ("P1 Marketing", "UC03", "Top-right. Synthetic CRM data is easy to build; directly feeds the shock response (personalisation)."),
     ("P2 Customer support", "UC04", "Top-right. 42% repetitive queries; low data risk if the Agent only uses a curated knowledge base."),
     ("P3 Finance", "UC05", "Bottom-right fill-in: low value alone but feasible in days, and it gives the CFO a benchmark and the budget envelope for every other case."),
-    ("P4 Operations", "UC06 + UC07", "Top-right. Forecast error drives air-freight and yarn over-buying; Ops chosen over HR because buyers' on-time delivery is the No.1 retention driver (assumed from merchandiser interviews, to be validated)."),
+    ("P4 Operations", "UC06 + UC07", "Top-right. Forecast error drives air-freight and yarn over-buying; Ops chosen over HR because buyers' on-time delivery is the No.1 retention driver (team assumption)."),
     ("P5 Sales", "UC08", "Top-right. Faster, tailored proposals for the largest segment; reuses P1 personas and P2 knowledge base."),
 ]
 

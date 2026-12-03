@@ -191,7 +191,7 @@ def change_plan():
         why="An English email and English e-learning ignore the low-digital-skills tension. Rewarding or appraising 'AI usage' drives "
             "box-ticking and feels like surveillance, which feeds resistance and the strike risk.")])
     d.callout("Rejected: tracking AI usage per employee in appraisals. It looks data-driven, but it measures activity, not value, and would "
-              "be read as surveillance by a workforce already worried about jobs.", kind="ai", title="Rejected AI output (for the viva)")
+              "be read as surveillance by a workforce already worried about jobs.", kind="ai", title="Rejected AI output")
     d.sources(["ADKAR"], extra=["Group sizes (28 merchandisers, ~120 supervisors) are ASSUMED."])
     return d.save(ROOT / "04_Decide" / "Change_Plan_ADKAR.docx")
 

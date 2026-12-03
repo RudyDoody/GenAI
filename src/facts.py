@@ -14,8 +14,8 @@ SHOCK = ("Competitor move: the main rival launches AI personalisation "
          "and cuts prices 10%.")
 RIVAL = "KnitSphere Apparels"  # fictional rival, Tiruppur
 TODAY = "17 November 2026"      # date the prompts in the prompt logs were run
-ISSUE_DATE = "24 November 2026"  # submission version date
-VERSION = "v1.1"
+ISSUE_DATE = "3 December 2026"  # submission version date
+VERSION = "Final"
 
 # ---------------------------------------------------------------- team ----
 # Team names: change here ONCE; every document, workbook and deck substitutes them for "Member N" / "{MN}".

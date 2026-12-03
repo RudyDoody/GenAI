@@ -109,7 +109,7 @@ def doc():
     d.h1("5. Prompt log: prompt, raw output, edited version")
     d.prompt_log(LOG)
     d.callout("Rejected: the AI's 'virtually debt-free' statement about the peer. It was confident, plausible and wrong (D/E about 0.30). "
-              "If it had reached the board it would have undermined every other number in our pitch.", kind="ai", title="Rejected AI output (for the viva)")
+              "If it had reached the board it would have undermined every other number in our pitch.", kind="ai", title="Rejected AI output")
     d.sources(["SPAL_AR25", "SPAL_FY25_RESULTS", "SPAL_CONCALL", "SPAL_BRSR24", "INDIA_UK_FTA"],
               extra=["Aggregator cross-checks: Screener.in, Business Standard capital-market news, Kotak Securities results pages (accessed Nov 2026)."])
     return d.save(P3 / "Peer_Annual_Report_Summary.docx")

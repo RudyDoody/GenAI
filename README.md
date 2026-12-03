@@ -54,9 +54,14 @@ highlighted **"Rejected AI output"** box for the viva.
 
 ## Submission status
 
-**Ready to submit:** `06_Submission/00_WeaveWorks_Group4_Complete_Submission.pdf` (all documents and both decks in the brief's order,
-75 pages), plus the individual PDFs `01_…` to `15_…` in the same folder. Spreadsheets (`*.xlsx`) and data files stay in their phase folders;
-attach them too if your instructor wants the working models.
+**Ready to submit (teacher version):**
+- `06_Submission/WeaveWorks_Group4_Final_Submission.pdf`: cover and contents, then the 13 graded sections in the brief's order (69 pages).
+- `06_Submission/WeaveWorks_Group4_Supporting_Files.zip`: the final PDF plus the working Excel models, Agent test results, editable decks,
+  datasets, Power BI data, creatives, and the Agent's instructions and knowledge base.
+- `06_Submission/sections/`: each section as its own PDF.
+
+Internal prep is **not** in the pack: `05_Defend/Individual_Viva_Prep.docx`, `05_Defend/Panel_QA_Demo_and_Run_of_Show.docx` and
+`05_Defend/Investment_Committee_Scorecard.xlsx` stay in the repo for the team only.
 
 | Requirement | Status |
 |---|---|

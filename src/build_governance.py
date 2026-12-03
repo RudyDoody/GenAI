@@ -210,7 +210,7 @@ def doc():
     d.prompt_log(GOV_LOG)
     d.callout("Rejected: the AI's claim that the DPDP Act 'does not apply to B2B companies'. It does: buyer staff and our own employees are "
               "data principals. Accepting it would have left the Agent, marketing and HR streams without a lawful basis.", kind="ai",
-              title="Rejected AI output (for the viva)")
+              title="Rejected AI output")
     d.sources(["DPDP", "DPDP_RULES", "CERTIN", "GDPR", "EU_AI_ACT", "CSDDD", "ESPR", "EU_FLR", "REACH"],
               extra=["Code on Wages, 2019; Industrial Relations Code, 2020 (Government of India).",
                      "This pack is a student consultancy exercise, not legal advice."])

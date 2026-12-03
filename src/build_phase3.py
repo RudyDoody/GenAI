@@ -177,7 +177,7 @@ def build_p5_log():
     d.h1("Prompt log: prompt, raw output, edited version")
     d.prompt_log(P5_LOG)
     d.callout("Rejected: the AI's total-cost numbers that made WeaveWorks '20% cheaper overall'. They were invented to win the slide, and one "
-              "challenge from the buyer would have destroyed our credibility.", kind="ai", title="Rejected AI output (for the viva)")
+              "challenge from the buyer would have destroyed our credibility.", kind="ai", title="Rejected AI output")
     d.sources([], extra=["All prices, costs and terms in the deck are illustrative assumptions."])
     return d.save(ROOT / "02_Build" / "P5_Sales" / "Sales_Prompt_Log.docx")
 

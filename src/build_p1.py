@@ -226,7 +226,7 @@ def build():
     d.callout("Persona raw output (Log 3) invented a statistic: '73% of German buyers will switch suppliers by 2026 because of "
               "CSDDD'. It had no source, so we deleted it. Email raw output (Log 4) promised 'guaranteed CSDDD compliance', a legal "
               "claim we cannot make. We replaced it with 'data your compliance team can use'.",
-              kind="ai", title="Rejected AI output (for the viva)")
+              kind="ai", title="Rejected AI output")
     d.sources(["CSDDD", "ESPR", "GDPR", "DPDP"], extra=[
         "LinkedIn, Google Ads and Meta character limits: platform help pages (checked Nov 2026; limits change, re-check before launch)."])
     return d.save(OUT / "Marketing_Pack.docx")

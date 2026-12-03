@@ -331,8 +331,7 @@ def doc():
                "**Decision:** for a 6-week loss of the main yarn spinner, the weighted matrix recommends **F: spot-buy from pre-qualified spinners + re-sequence orders by forecast** (B + D)."],
               kind="info", title="Summary")
     d.h1("1. Why Operations (not HR) as the 4th prototype")
-    d.p("EU buyers rank on-time delivery and compliance above price for repeat orders (team assumption from merchandiser interviews, to be "
-        "validated). Forecast error causes three costs at WeaveWorks: yarn over-buying, last-minute job-work at premium rates, and air freight "
+    d.p("EU buyers rank on-time delivery and compliance above price for repeat orders (team assumption). Forecast error causes three costs at WeaveWorks: yarn over-buying, last-minute job-work at premium rates, and air freight "
         "when shipments slip. The HR stream (bias-checked JDs and screening) is in the roadmap at H3 (UC13).")
     d.h1("2. Forecast method")
     d.numbered([
@@ -379,7 +378,7 @@ def doc():
     d.prompt_log(OPS_LOG)
     d.callout("Rejected: the AI's first forecast suggestion, a 12-month moving average with no seasonality. It would have under-forecast every "
               "SS and AW peak by 15-20% and hidden the capacity gap. We kept the AI's suggestion only as the naive baseline.",
-              kind="ai", title="Rejected AI output (for the viva)")
+              kind="ai", title="Rejected AI output")
     d.sources([], extra=["Red Sea / Suez rerouting adding 10-14 days to Asia-Europe transit (2024-25) is widely reported in shipping-industry news; "
                          "treat the exact days as assumed."])
     return d.save(P4 / "Operations_Pack.docx")
@@ -391,7 +390,7 @@ OPS_LOG = [
                 "forecasting method that a COO can build and explain in Excel without add-ins, and how to back-test it.",
          raw="'Use a 12-month moving average and project it forward. Alternatively use FORECAST.ETS which handles everything automatically.'",
          edited="Classical decomposition (CMA seasonal index x linear trend) with an explicit 12-month back-test; FORECAST.ETS kept as an optional comparison.",
-         why="A plain moving average ignores seasonality. FORECAST.ETS is a black box the COO cannot explain in the viva or audit in the panel Q&A."),
+         why="A plain moving average ignores seasonality. FORECAST.ETS is a black box the COO could not explain to the board or audit."),
     dict(title="Write the DAX variance measure",
          prompt="Write DAX measures for Actual, Forecast (only forecast_type = Backtest), Forecast Variance, Variance % and MAPE across month and product.",
          raw="'Forecast Variance = SUM(fact_shipments[shipped_pieces]) - SUM(fact_forecast[forecast_pieces])' and "
